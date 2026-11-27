@@ -156,4 +156,6 @@ Marqusee α-helix template family from Marqusee, S. & Baldwin, R. L.
 peptides of de novo design.* PNAS, 84(24), 8898–8902.
 <https://doi.org/10.1073/pnas.84.24.8898>
 
-3Dm
+3Dmol.js from Rego, N. & Koes, D. (2015). *3Dmol.js: molecular
+visualization with WebGL.* Bioinformatics, 31(8), 1322–1324.
+<https://doi.org/10.1093/bioinformatics/btu829>
